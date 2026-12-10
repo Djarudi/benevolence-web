@@ -4,6 +4,7 @@ import donDivinImg from "@/assets/team-don-divin-bayubahe.png";
 import marieDorisImg from "@/assets/team-marie-doris.jpg";
 import dylanImg from "@/assets/team-dylan-mugenga.png";
 import djarudiImg from "@/assets/team-djarudi-habimana.jpg";
+import annahImg from "@/assets/team-annah-mukabagorora.jpg";
 
 const teamMembers = [
   {
@@ -35,6 +36,11 @@ const teamMembers = [
     name: "Oreste Ishimwe",
     role: "Finance and Administration Officer",
     image: oresteImg,
+  },
+  {
+    name: "Annah Mukabagorora",
+    role: "Accountant",
+    image: annahImg,
   },
   {
     name: "Don Divin Bayubahe",
