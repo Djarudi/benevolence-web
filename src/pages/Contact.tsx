@@ -3,6 +3,7 @@ import { Mail, MapPin, Phone, Send } from "lucide-react";
 import emailjs from "@emailjs/browser";
 import { useToast } from "@/hooks/use-toast";
 import { supabase } from "@/integrations/supabase/client";
+import contactPhoto from "@/assets/contact-student.jpg";
 
 const EMAILJS_SERVICE_ID = "service_jyh7z5p";
 const EMAILJS_TEMPLATE_ID = "template_6n1i1ht";
@@ -94,6 +95,12 @@ const Contact = () => {
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 max-w-5xl mx-auto">
             <div className="space-y-8">
+              <img
+                src={contactPhoto}
+                alt="A smiling student in school uniform"
+                className="w-full h-auto rounded-2xl border border-border shadow-sm"
+                loading="lazy"
+              />
               <h2 className="font-heading text-2xl font-bold text-foreground">Get in Touch</h2>
               <div className="space-y-6">
                 <div className="flex items-start gap-4">
