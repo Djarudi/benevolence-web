@@ -82,7 +82,7 @@ const Contact = () => {
 
   return (
     <div>
-      <section className="relative h-[40vh] min-h-[300px] flex items-center justify-center bg-accent">
+      <section className="relative h-[35vh] min-h-[280px] flex items-center justify-center bg-accent">
         <div className="relative z-10 text-center px-4">
           <h1 className="font-heading text-4xl md:text-5xl font-bold text-accent-foreground">Contact Us</h1>
           <p className="text-accent-foreground/80 mt-4 max-w-2xl mx-auto text-lg">
@@ -91,16 +91,14 @@ const Contact = () => {
         </div>
       </section>
 
+      <section className="relative h-[70vh] min-h-[520px] md:min-h-[800px] md:max-h-[820px] overflow-hidden">
+        <img src={contactPhoto} alt="A smiling student in school uniform" className="absolute inset-0 w-full h-full object-cover object-top" />
+      </section>
+
       <section className="py-20 bg-card">
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 max-w-5xl mx-auto">
             <div className="space-y-8">
-              <img
-                src={contactPhoto}
-                alt="A smiling student in school uniform"
-                className="w-full h-auto rounded-2xl border border-border shadow-sm"
-                loading="lazy"
-              />
               <h2 className="font-heading text-2xl font-bold text-foreground">Get in Touch</h2>
               <div className="space-y-6">
                 <div className="flex items-start gap-4">
