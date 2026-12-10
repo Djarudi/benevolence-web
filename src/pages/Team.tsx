@@ -5,6 +5,7 @@ import marieDorisImg from "@/assets/team-marie-doris.jpg";
 import dylanImg from "@/assets/team-dylan-mugenga.png";
 import djarudiImg from "@/assets/team-djarudi-habimana.jpg";
 import annahImg from "@/assets/team-annah-mukabagorora.jpg";
+import galilleImg from "@/assets/team-galille-kayumba.png";
 
 const teamMembers = [
   {
@@ -55,7 +56,7 @@ const teamMembers = [
   {
     name: "Galille Mugenzi Kayumba",
     role: "Goodwill Ambassador - Europe",
-    image: "https://i.ibb.co/XrP69xV9/image.png",
+    image: galilleImg,
   },
 ];
 
