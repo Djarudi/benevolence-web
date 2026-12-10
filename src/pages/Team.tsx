@@ -24,9 +24,9 @@ const teamMembers = [
     image: julesImg,
   },
   {
-    name: "Fabrice Iradukunda",
-    role: "Talent & Community Engagement Coordinator",
-    image: "https://i.ibb.co/nswbytLH/image.png",
+    name: "Oreste Ishimwe",
+    role: "Finance and Administration Officer",
+    image: oresteImg,
   },
   {
     name: "Jean Pierre Hakizuwera",
@@ -34,19 +34,9 @@ const teamMembers = [
     image: "https://i.ibb.co/Z6bB9h0S/image.png",
   },
   {
-    name: "Oreste Ishimwe",
-    role: "Finance and Administration Officer",
-    image: oresteImg,
-  },
-  {
     name: "Annah Mukabagorora",
     role: "Accountant",
     image: annahImg,
-  },
-  {
-    name: "Don Divin Bayubahe",
-    role: "Digital Innovation Officer",
-    image: donDivinImg,
   },
   {
     name: "Marie Doris Kirezi Gasasira",
@@ -54,9 +44,19 @@ const teamMembers = [
     image: marieDorisImg,
   },
   {
+    name: "Don Divin Bayubahe",
+    role: "Digital Innovation Officer",
+    image: donDivinImg,
+  },
+  {
     name: "Galille Mugenzi Kayumba",
     role: "Goodwill Ambassador - Europe",
     image: galilleImg,
+  },
+  {
+    name: "Fabrice Iradukunda",
+    role: "Talent & Community Engagement Coordinator",
+    image: "https://i.ibb.co/nswbytLH/image.png",
   },
 ];
 
